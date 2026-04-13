@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@☄️ 𝘹_𝘕𝘦𝘚𝘩_𝘱𝘢𝘨𝘦🌀🌊</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background: #050510;
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header{
+      padding: 20px;
+      text-align: center;
+      background: linear-gradient(90deg, #ff00cc, #00ffff, #00ff6a);
+      color: black;
+      font-weight: bold;
+      font-size: 20px;
+      border-bottom: 3px solid white;
+    }
+
+    nav{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      padding:15px;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top:0;
+      z-index: 100;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover{
+      color:#00ffff;
+      text-shadow: 0 0 10px #00ffff;
+    }
+
+    .hero{
+      padding: 70px 20px;
+      text-align:center;
+      background: radial-gradient(circle at top, #1a0033, #050510);
+    }
+
+    .hero h1{
+      font-size: 35px;
+      background: linear-gradient(90deg, #ff00cc, #00ffff, #00ff6a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p{
+      margin-top: 15px;
+      font-size: 18px;
+      opacity: 0.8;
+    }
+
+    .btns{
+      margin-top: 30px;
+      display:flex;
+      justify-content:center;
+      gap:15px;
+      flex-wrap: wrap;
+    }
+
+    .btn{
+      padding: 12px 25px;
+      border-radius: 30px;
+      border:none;
+      cursor:pointer;
+      font-weight:bold;
+      text-decoration:none;
+      transition: 0.3s;
+      color:black;
+      background: linear-gradient(90deg, #ff00cc, #00ffff);
+    }
+
+    .btn:hover{
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #00ffff;
+    }
+
+    section{
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin:auto;
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom: 30px;
+      font-size: 28px;
+      background: linear-gradient(90deg, #ff00cc, #00ffff, #00ff6a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .cards{
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap:20px;
+    }
+
+    .card{
+      background: rgba(255,255,255,0.05);
+      border: 2px solid rgba(255,255,255,0.1);
+      border-radius: 15px;
+      padding: 20px;
+      transition: 0.3s;
+    }
+
+    .card:hover{
+      transform: translateY(-8px);
+      border: 2px solid #00ffff;
+      box-shadow: 0 0 15px #00ffff;
+    }
+
+    .card h3{
+      margin-bottom: 10px;
+      color:#00ffff;
+    }
+
+    .card p{
+      opacity: 0.85;
+      line-height: 1.5;
+    }
+
+    .contact{
+      text-align:center;
+    }
+
+    .contact a{
+      display:inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-weight:bold;
+      text-decoration:none;
+      background: linear-gradient(90deg, #00ff6a, #00ffff);
+      color:black;
+      transition:0.3s;
+    }
+
+    .contact a:hover{
+      box-shadow: 0 0 15px #00ff6a;
+      transform: scale(1.05);
+    }
+
+    footer{
+      text-align:center;
+      padding: 20px;
+      background: rgba(255,255,255,0.05);
+      margin-top: 30px;
+      opacity:0.8;
+    }
+
+    /* popup enter */
+    .enter-popup{
+      position: fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background: rgba(0,0,0,0.9);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      z-index: 9999;
+      flex-direction: column;
+      text-align:center;
+      padding:20px;
+    }
+
+    .enter-popup h1{
+      font-size: 28px;
+      margin-bottom: 15px;
+      background: linear-gradient(90deg, #ff00cc, #00ffff, #00ff6a);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .enter-popup button{
+      margin-top: 20px;
+      padding: 14px 30px;
+      border:none;
+      border-radius: 30px;
+      cursor:pointer;
+      font-weight:bold;
+      font-size: 16px;
+      background: linear-gradient(90deg, #ff00cc, #00ffff);
+      color:black;
+      transition:0.3s;
+    }
+
+    .enter-popup button:hover{
+      transform: scale(1.08);
+      box-shadow: 0 0 20px #00ffff;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Auto music popup -->
+  <div class="enter-popup" id="popup">
+    <h1>Welcome to @☄️ 𝘹_𝘕𝘦𝘚𝘩_𝘱𝘢𝘨𝘦🌀🌊</h1>
+    <p style="opacity:0.8;">Click Enter to Start Music 🎶</p>
+    <button onclick="startMusic()">ENTER WEBSITE</button>
+  </div>
+
+  <audio id="bgmusic" loop>
+    <!-- https://songhub.lk/song/mata-aye-ona-neera-raveen-tharuka -->
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+  <header>
+    @☄️ 𝘹_𝘕𝘦𝘚𝘩_𝘱𝘢𝘨𝘦🌀🌊 | Professional Editing Services
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero" id="home">
+    <h1>Creative Photo & Video Editing</h1>
+    <p>High Quality | Cinematic | Trending Style Editing</p>
+
+    <div class="btns">
+      <a class="btn" href="https://wa.me/qr/PFWSIDPIP5E5I1" target="_blank">WhatsApp</a>
+      <a class="btn" href="https://www.facebook.com/share/189HkEsKqY/" target="_blank">Facebook</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <h3>@☄️ 𝘹_𝘕𝘦𝘚𝘩_𝘱𝘢𝘨𝘦🌀🌊</h3>
+      <p>
+        I provide professional photo & video editing services with high quality,
+        modern trending effects, cinematic styles and creative designs.
+        Contact me anytime for your editing works.
+      </p>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>My Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Photo Editing</h3>
+        <p>Retouching, color grading, cinematic edits, background change & more.</p>
+      </div>
+
+      <div class="card">
+        <h3>Video Editing</h3>
+        <p>Reels editing, transitions, slow motion, effects, music sync & more.</p>
+      </div>
+
+      <div class="card">
+        <h3>Logo / Poster Design</h3>
+        <p>Business logos, flyer designs, social media banners, thumbnails.</p>
+      </div>
+
+      <div class="card">
+        <h3>Social Media Content</h3>
+        <p>FB / TikTok / Insta trending content edits with high quality output.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Sample Work 01</h3>
+        <p>Upload your edited photo examples here.</p>
+      </div>
+
+      <div class="card">
+        <h3>Sample Work 02</h3>
+        <p>Add your cinematic edits or posters here.</p>
+      </div>
+
+      <div class="card">
+        <h3>Sample Work 03</h3>
+        <p>Show your best editing creations.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <a href="https://wa.me/qr/PFWSIDPIP5E5I1" target="_blank">Chat on WhatsApp</a>
+    <a href="https://www.facebook.com/share/189HkEsKqY/" target="_blank">Visit Facebook</a>
+  </section>
+
+  <footer>
+    © 2026 @☄️ 𝘹_𝘕𝘦𝘚𝘩_𝘱𝘢𝘨𝘦🌀🌊 | All Rights Reserved
+  </footer>
+
+  <script>
+    function startMusic(){
+      let audio = document.getElementById("bgmusic");
+      audio.play();
+      document.getElementById("popup").style.display = "none";
+    }
+  </script>
+
+</body>
+</html>
